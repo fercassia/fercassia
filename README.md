@@ -4,8 +4,8 @@
 
 ### About me:
 
-- 🔭 Currently I'm working as Quality Assurance at [Raro labs](https://rarolabs.com.br/)
-- 🎓 I'm QA Analist graduating by Software Engineering on Estácio de Sá
+- 🔭 Currently I'm a Quality Software Engineering
+- 🎓 I'm Gratuated by Systems Analysis and Development on Estácio de Sá
 - 🌱 Besides of my academic studies, I'm improving my knowledge in Manual and Automated Tests Front, API, TestContainer and Back-End Development.
 - 💬 I like to learn new things, play some videogames and read in the spare time.
 - 🧠 I always try to programm something new for as long as I can.
@@ -14,7 +14,7 @@
 
 ![JS](https://img.shields.io/badge/JavaScript-%231e202c?style=for-the-badge&logo=javascript&logoColor=white)
 ![TS](https://img.shields.io/badge/TypeScript-%231e202c?style=for-the-badge&logo=typescript&logoColor=white)
-![NESTJS](https://img.shields.io/badge/nestjs-%231e202c?style=for-the-badge&logo=nestjs&logoColor=white)
+![JAVA](https://img.shields.io/badge/Java-%231e202c.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![CYPRESS](https://img.shields.io/badge/cypress-%231e202c?style=for-the-badge&logo=cypress&logoColor=white)
 ![PLAYWRIGHT](https://img.shields.io/badge/playwright-%231e202c?style=for-the-badge&logo=playwright&logoColor=white)
 ![DOCKER](https://img.shields.io/badge/docker-%231e202c?style=for-the-badge&logo=docker&logoColor=white)
@@ -27,6 +27,7 @@
 ![POSTMAN](https://img.shields.io/badge/Postman-%231e202c?style=for-the-badge&logo=postman&logoColor=white)
 ![INSOMNIA](https://img.shields.io/badge/Insomnia-%231e202c?logo=insomnia&logoColor=white&style=for-the-badge)
 ![SWAGGER](https://img.shields.io/badge/-Swagger-%231e202c?style=for-the-badge&logo=swagger&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-%231e202c?style=for-the-badge&logo=json&logoColor=fff)
 ![SonarQube](https://img.shields.io/badge/SonarQube-%231e202c?style=for-the-badge&logo=sonarqube&logoColor=4E9BCD)
 ![GitHub](https://img.shields.io/badge/github-%231e202c.svg?style=for-the-badge&logo=github&logoColor=white)
 ![Bitbucket](https://img.shields.io/badge/bitbucket-%231e202c.svg?style=for-the-badge&logo=bitbucket&logoColor=white)
@@ -36,12 +37,13 @@
  
  <div>
         <a target="_blank" href="https://www.linkedin.com/in/fercassia/">
-            <img align="left" alt="LinkedIN" src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+            <img align="left" alt="Linked in" src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff" />
         <a/>
         <a target="_blank" href="https://api.whatsapp.com/send?phone=5531999291916">
-            <img align="left" alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" />
+            <img align="left" alt="WhatsApp" src="https://img.shields.io/badge/WhatsApp-25D366?logo=whatsapp&logoColor=white" />
         <a/>                
-        <a target="_blank" href="mailto:feh.cmrg@outlook.com">
-            <img align="left" alt="Email" src= "https://img.shields.io/badge/Microsoft_Outlook-0078D4?style=for-the-badge&logo=microsoft-outlook&logoColor=white"/>
+        <a target="_blank" href="mailto:feh.cmrg@gmail.com">
+            <img align="left" alt="Email" src= "https://img.shields.io/badge/Gmail-D14836?logo=gmail&logoColor=white"/>
         <a/>
+
  </div>
